@@ -9,11 +9,11 @@ Here are some professional tools that i use on a regular basis depending on the 
 | Designing | Front-End | Photo Editing |
 | :-----------| :----------- | :-------------- |
 | Figma | Html5 & CSS3 | Adobe Photoshop | 
-| Adobe XD | Javascript | Adobe Lightroom | 
-| Adobe Illustrator | Typescript | Gimp | 
-| Adobe Indesign | React | | 
+| | Javascript | Adobe Lightroom | 
+| | Typescript | Gimp | 
+| | Vite | | 
+| | Nextjs | | 
 | | TailwindCss | |
-| | BootStrap | | 
 
 ## Reach Me via
 ```patreon
